@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#101114"/>
+  <path d="M0 0h1280v720H0z" fill="#22252d"/>
+  <path d="M1020-20 1280 120v600H770z" fill="#ff6b4a"/>
+  <path d="M0 560 430 180l260 540H0z" fill="#55d6ff"/>
+  <circle cx="804" cy="340" r="184" fill="#b7ff43"/>
+  <path d="M700 270h215l66 96-66 96H700l-66-96z" fill="#101114"/>
+  <circle cx="740" cy="366" r="28" fill="#f4f1ea"/>
+  <circle cx="877" cy="366" r="28" fill="#f4f1ea"/>
+  <path d="M790 330h40M810 310v40" stroke="#f4f1ea" stroke-width="18" stroke-linecap="round"/>
+  <text x="76" y="238" fill="#f4f1ea" font-family="Arial Black, Arial, sans-serif" font-size="94" font-weight="900">NEW</text>
+  <text x="76" y="360" fill="#101114" stroke="#f4f1ea" stroke-width="10" paint-order="stroke" font-family="Arial Black, Arial, sans-serif" font-size="108" font-weight="900">LEVEL</text>
+  <text x="76" y="484" fill="#b7ff43" font-family="Arial Black, Arial, sans-serif" font-size="108" font-weight="900">UNLOCKED</text>
+</svg>

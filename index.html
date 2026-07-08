@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Георги Бобев | Bobev Designs</title>
+    <meta
+      name="description"
+      content="Портфолио сайт на Георги Бобев - bobev.designs. Постери, музикални cover art дизайни, спортни постери и дигитален дизайн."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar" aria-label="Основна навигация">
+      <a class="brand" href="#home" aria-label="Към началото">
+        <span class="brand-mark">B</span>
+        <span>Bobev.Designs</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#work">Работи</a>
+        <a href="#services">Стил</a>
+        <a href="#about">За мен</a>
+      </nav>
+      <a class="icon-button" href="https://www.instagram.com/bobev.designs/" target="_blank" rel="noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8Zm8.7 2.1a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8ZM12 7.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8Zm0 2a2.9 2.9 0 1 0 0 5.8 2.9 2.9 0 0 0 0-5.8Z"/></svg>
+      </a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-label="Начало">
+        <div class="hero-copy">
+          <p class="eyebrow">10 клас | Bobev Designs | Poster & cover art</p>
+          <h1>Георги</h1>
+          <p class="lead">
+            Създавам дигитални постери, music cover art, спортни визии и social designs
+            с драматична атмосфера, силен контраст и композиция, която веднага хваща окото.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">Виж портфолиото</a>
+            <a class="button secondary" href="https://www.instagram.com/bobev.designs/" target="_blank" rel="noreferrer">Instagram профил</a>
+          </div>
+        </div>
+
+        <div class="hero-showcase" aria-label="Избрани постери">
+          <img class="hero-poster poster-a" src="assets/poster-imeto-emanuela.png" alt="Името Емануела постер" />
+          <img class="hero-poster poster-b" src="assets/poster-ronaldo.png" alt="Ronaldo спортен постер" />
+          <img class="hero-poster poster-c" src="assets/poster-varcolakat.png" alt="Върколакът музикален постер" />
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Кратка информация">
+        <div>
+          <strong>7</strong>
+          <span>реални проекта в сайта</span>
+        </div>
+        <div>
+          <strong>10</strong>
+          <span>клас</span>
+        </div>
+        <div>
+          <strong>@</strong>
+          <span>bobev.designs</span>
+        </div>
+      </section>
+
+      <section id="work" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Portfolio</p>
+          <h2>Постери и дигитални визии</h2>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Филтър по тип работа">
+          <button class="filter active" type="button" data-filter="all" onclick="filterWork('all', this)">Всички</button>
+          <button class="filter" type="button" data-filter="music" onclick="filterWork('music', this)">Music covers</button>
+          <button class="filter" type="button" data-filter="sport" onclick="filterWork('sport', this)">Sport</button>
+          <button class="filter" type="button" data-filter="event" onclick="filterWork('event', this)">Event</button>
+        </div>
+
+        <div class="gallery" aria-live="polite">
+          <article class="work-card" data-category="music">
+            <button class="preview-button" type="button" data-title="Името Емануела" data-src="assets/poster-imeto-emanuela.png">
+              <img src="assets/poster-imeto-emanuela.png" alt="Името Емануела постер" />
+            </button>
+            <div class="work-meta">
+              <span>Music</span>
+              <h3>Името Емануела</h3>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="sport">
+            <button class="preview-button" type="button" data-title="Ronaldo World Cup 2026" data-src="assets/poster-ronaldo.png">
+              <img src="assets/poster-ronaldo.png" alt="Ronaldo World Cup 2026 постер" />
+            </button>
+            <div class="work-meta">
+              <span>Sport</span>
+              <h3>Ronaldo</h3>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="music">
+            <button class="preview-button" type="button" data-title="Върколакът" data-src="assets/poster-varcolakat.png">
+              <img src="assets/poster-varcolakat.png" alt="Върколакът постер" />
+            </button>
+            <div class="work-meta">
+              <span>Music</span>
+              <h3>Върколакът</h3>
+            </div>
+          </article>
+
+          <article class="work-card wide" data-category="music">
+            <button class="preview-button" type="button" data-title="Тактика" data-src="assets/poster-taktika.png">
+              <img src="assets/poster-taktika.png" alt="Тактика постер" />
+            </button>
+            <div class="work-meta">
+              <span>Music</span>
+              <h3>Тактика</h3>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="music">
+            <button class="preview-button" type="button" data-title="Хавте" data-src="assets/poster-navite.png">
+              <img src="assets/poster-navite.png" alt="Хавте постер" />
+            </button>
+            <div class="work-meta">
+              <span>Music</span>
+              <h3>Хавте</h3>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="music">
+            <button class="preview-button" type="button" data-title="Кой бе кой" data-src="assets/poster-koi-be-koi.png">
+              <img src="assets/poster-koi-be-koi.png" alt="Кой бе кой постер" />
+            </button>
+            <div class="work-meta">
+              <span>Music</span>
+              <h3>Кой бе кой</h3>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="event">
+            <button class="preview-button" type="button" data-title="Apex екстремни приключения" data-src="assets/poster-apex.png">
+              <img src="assets/poster-apex.png" alt="Apex екстремни приключения постер" />
+            </button>
+            <div class="work-meta">
+              <span>Event</span>
+              <h3>Apex 2026</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="services" class="section split">
+        <div class="section-heading">
+          <p class="eyebrow">Style</p>
+          <h2>В какво се развивам</h2>
+        </div>
+        <div class="service-list">
+          <div class="service-item">
+            <span class="service-icon">01</span>
+            <div>
+              <h3>Music cover art</h3>
+              <p>Драматични визии с артисти, cinematic mood, метални заглавия и силна атмосфера.</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <span class="service-icon">02</span>
+            <div>
+              <h3>Спортни постери</h3>
+              <p>Чисти композиции с голям герой, движение, енергия и premium усещане.</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <span class="service-icon">03</span>
+            <div>
+              <h3>Event visuals</h3>
+              <p>Плакати за събития с ясна информация, силен първи поглед и запомнящ се стил.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Уча се, експериментирам и изграждам собствен визуален почерк.</h2>
+        </div>
+        <p>
+          Казвам се Георги, ученик съм в 10 клас и се развивам в дигиталния дизайн.
+          Рисуването ми е хоби, а постерите са начинът да комбинирам композиция,
+          типография, снимки и настроение в завършена визия.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 Георги Бобев</span>
+      <button class="button secondary small" type="button" id="copyMessage">Копирай съобщение за Instagram</button>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" type="button" aria-label="Затвори">×</button>
+      <img src="" alt="" />
+      <p></p>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Съобщението е копирано.</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

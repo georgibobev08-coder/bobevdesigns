@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#f4f1ea"/>
+  <rect x="82" y="78" width="736" height="1044" fill="#101114"/>
+  <path d="M82 78h736v294H82z" fill="#7765ff"/>
+  <path d="M82 828h736v294H82z" fill="#b7ff43"/>
+  <text x="118" y="225" fill="#f4f1ea" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900">TYPE</text>
+  <text x="118" y="334" fill="#101114" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900">LAB</text>
+  <text x="112" y="522" fill="#f4f1ea" font-family="Arial Black, Arial, sans-serif" font-size="170" font-weight="900">A</text>
+  <text x="274" y="522" fill="#ff6b4a" font-family="Arial Black, Arial, sans-serif" font-size="170" font-weight="900">B</text>
+  <text x="444" y="522" fill="#55d6ff" font-family="Arial Black, Arial, sans-serif" font-size="170" font-weight="900">C</text>
+  <rect x="118" y="610" width="560" height="18" fill="#f4f1ea"/>
+  <rect x="118" y="670" width="440" height="18" fill="#f4f1ea"/>
+  <rect x="118" y="730" width="620" height="18" fill="#f4f1ea"/>
+  <text x="118" y="1000" fill="#101114" font-family="Arial Black, Arial, sans-serif" font-size="78" font-weight="900">DESIGN</text>
+</svg>

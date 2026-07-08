@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#f4f1ea"/>
+  <rect x="90" y="90" width="900" height="900" fill="#101114"/>
+  <rect x="150" y="150" width="470" height="470" fill="#55d6ff"/>
+  <rect x="460" y="460" width="470" height="470" fill="#ff6b4a"/>
+  <rect x="230" y="230" width="620" height="620" fill="none" stroke="#b7ff43" stroke-width="34"/>
+  <text x="158" y="762" fill="#f4f1ea" font-family="Arial Black, Arial, sans-serif" font-size="82" font-weight="900">CAROUSEL</text>
+  <text x="158" y="858" fill="#101114" stroke="#f4f1ea" stroke-width="8" paint-order="stroke" font-family="Arial Black, Arial, sans-serif" font-size="82" font-weight="900">COVER</text>
+</svg>

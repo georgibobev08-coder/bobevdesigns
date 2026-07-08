@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#101114"/>
+  <path d="M70 120h760v960H70z" fill="#f4f1ea"/>
+  <path d="M116 166h668v868H116z" fill="#15171b"/>
+  <circle cx="650" cy="324" r="176" fill="#b7ff43"/>
+  <circle cx="275" cy="786" r="260" fill="#55d6ff"/>
+  <path d="M125 910 790 244" stroke="#ff6b4a" stroke-width="46"/>
+  <path d="M120 358h660" stroke="#f4f1ea" stroke-width="24"/>
+  <text x="145" y="500" fill="#f4f1ea" font-family="Arial Black, Arial, sans-serif" font-size="118" font-weight="900">NEON</text>
+  <text x="145" y="618" fill="#f4f1ea" font-family="Arial Black, Arial, sans-serif" font-size="118" font-weight="900">MOTION</text>
+  <text x="150" y="705" fill="#101114" font-family="Arial, sans-serif" font-size="42" font-weight="800">POSTER DESIGN</text>
+  <rect x="145" y="820" width="330" height="42" fill="#b7ff43"/>
+  <rect x="145" y="884" width="490" height="42" fill="#ff6b4a"/>
+  <rect x="145" y="948" width="250" height="42" fill="#55d6ff"/>
+</svg>

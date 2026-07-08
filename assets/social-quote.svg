@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#101114"/>
+  <circle cx="200" cy="210" r="118" fill="#b7ff43"/>
+  <circle cx="884" cy="850" r="142" fill="#7765ff"/>
+  <path d="M126 686h828" stroke="#55d6ff" stroke-width="28"/>
+  <text x="130" y="314" fill="#f4f1ea" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900">MAKE</text>
+  <text x="130" y="426" fill="#f4f1ea" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900">IT</text>
+  <text x="130" y="538" fill="#ff6b4a" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900">VISUAL</text>
+  <text x="132" y="772" fill="#f4f1ea" font-family="Arial, sans-serif" font-size="42" font-weight="800">DIGITAL DESIGN</text>
+  <text x="132" y="832" fill="#f4f1ea" font-family="Arial, sans-serif" font-size="42" font-weight="800">BY GEORGI</text>
+</svg>
